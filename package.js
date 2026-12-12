@@ -4,7 +4,7 @@ Package.describe({
   summary:
     'Easily create forms with automatic insert and update, and automatic reactive validation.',
   git: 'https://github.com/aldeed/meteor-autoform.git',
-  version: '8.0.0'
+  version: '8.0.1'
 })
 
 Npm.depends({
@@ -78,7 +78,7 @@ Package.onTest(function (api) {
     'momentjs:moment@2.30.1'
   ], 'client', { weak: true })
   api.use([
-    'aldeed:autoform@8.0.0',
+    'aldeed:autoform@8.0.1',
     'aldeed:moment-timezone',
     'aldeed:simple-schema@2.0.0'
   ], 'client')
