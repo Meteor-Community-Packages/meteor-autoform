@@ -19,7 +19,7 @@
     "puppeteer": "^24.11.2"
   },
   "devDependencies": {
-    "@babel/core": "^7.12.7",
+    "@babel/core": "^7.29.19",
     "@babel/eslint-parser": "^7.12.1",
     "chai": "^4.2.0",
     "eslint-config-standard": "^16.0.2",
