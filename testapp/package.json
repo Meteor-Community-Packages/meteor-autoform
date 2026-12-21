@@ -16,7 +16,7 @@
     "bootstrap": "^5.3.3",
     "jquery": "^3.7.1",
     "meteor-node-stubs": "^1.2.32",
-    "puppeteer": "^24.11.2"
+    "puppeteer": "^26.3.0"
   },
   "devDependencies": {
     "@babel/core": "^7.29.19",
