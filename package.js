@@ -8,7 +8,7 @@ Package.describe({
 })
 
 Npm.depends({
-  'mongo-object': '3.0.1'
+  'mongo-object': '3.0.7'
 })
 
 Package.onUse(function (api) {
