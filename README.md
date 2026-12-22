@@ -1310,7 +1310,7 @@ Note that the `update` and `method-update` forms call `formToModifier` instead o
 
 ## Putting Field Attribute Defaults in the Schema
 
-If you are using the `quickForm`, `afQuickField`, `afFormGroup`, `afObjectField`, or `afArrayField` components, you may find that you want to set an attribute on something generated within those templates. In most cases, you can do this by setting attribute defaults in the corresponding schema definition. Add an `autoform` property to the schema defininition, and set it to an object specifying attribute defaults. For example, to ensure a field is always rendered as a textarea, you could do this:
+If you are using the `quickForm`, `afQuickField`, `afFormGroup`, `afObjectField`, or `afArrayField` components, you may find that you want to set an attribute on something generated within those templates. In most cases, you can do this by setting attribute defaults in the corresponding schema definition. Add an `autoform` property to the schema definition, and set it to an object specifying attribute defaults. For example, to ensure a field is always rendered as a textarea, you could do this:
 
 ```js
 summary: {
